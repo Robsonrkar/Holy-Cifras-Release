@@ -1,0 +1,5 @@
+{
+ "version": "0.36.0",
+ "sha256": "4f4d19bee6946ff5e40a5b657a9f2c1d8231e008ccfd09f25df8ad6d922307aa",
+ "notes": "## Novidades da 0.36.0\n- **Por dentro, o HTML das telas mais seguro (parte 1):** 19 telas (Biblioteca, Editor, Áudios, Dinâmica, Equipes e escala, Palco, Ajuda, Relatórios, Pastas e integrações, atualização, alertas, link público e Biblioteca da equipe) e as janelas de pergunta passaram a montar o HTML por um ajudante que escapa todo texto sozinho. Nada muda no uso: um nome com & < > \" ' continua aparecendo como foi digitado, e fica mais difícil um esquecimento deixar passar um texto como HTML.\n- **Verificação do código mais rígida:** três regras do verificador (valor guardado e nunca usado, erro sem a causa original, gerador sem yield) voltaram a valer, e os 16 lugares apontados foram ajustados."
+}

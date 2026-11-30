@@ -1,0 +1,5 @@
+{
+ "version": "0.40.0",
+ "sha256": "2bf0e9c2a928ad172df6727571303ef9e489f246d07f62e6f671c6519fa85257",
+ "notes": "## Novidades da 0.40.0\n- **Solo de guitarra em tablatura animada:** no 🎼 Estudo da música, o botão \"🎸 Solo em tab\" abre o solo de guitarra numa tela grande, no tempo da música. No alto, a tablatura de 6 linhas corre da direita para a esquerda e cada número de casa passa pela linha vermelha na hora em que a nota soa; embaixo, o braço da guitarra em perspectiva acende a corda e a casa da nota que está tocando (e mostra a próxima com um contorno).\n- Dá para escolher o solo, voltar ao começo dele, **repetir o solo sem parar** e tocar mais devagar (a 50% as notas ficam mais espaçadas e continuam no tempo). Barra de espaço toca e pausa; Esc fecha.\n- O botão aparece nos louvores em que o estudo achou um solo de guitarra (ou em que você marcou um com A, B e \"＋ Marcar solo de A a B\"). As casas e as cordas são uma estimativa feita pelo computador."
+}

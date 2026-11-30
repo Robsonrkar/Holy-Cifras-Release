@@ -1,0 +1,5 @@
+{
+ "version": "0.39.0",
+ "sha256": "23e1d4edd1c3e684c4b7a4fd5908721ef868f42fdc66f7c8a72da9983d2caffb",
+ "notes": "## Novidades da 0.39.0\n- **Aviso de set não publicado:** ao sair do set (◀ Todos os sets, outro botão do menu, + Novo set ou Duplicar), o Holy Cifras avisa se o set foi criado e nunca publicado para a equipe, ou se mudou depois da última publicação, e diz o que mudou (as músicas, a escala ou os dados do set). Dá para publicar na hora, sair sem publicar ou não ser avisado de novo daquele set até a próxima mudança.\n- **Ao fechar o programa:** se algum set tem mudança sem publicar, aparece a lista deles, com \"Voltar e publicar\" (abre o primeiro na publicação) ou \"Fechar sem publicar\".\n- **Selo na lista de sets:** \"⚠️ não publicado\" nos sets com mudança que a equipe ainda não vê.\n- Só avisa quem publica sets (equipe online ligada e permissão \"Publicar sets e escala\"). Culto que já passou, sets antigos que nunca foram publicados e set tirado da equipe não avisam."
+}

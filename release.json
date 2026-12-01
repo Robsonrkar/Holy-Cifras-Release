@@ -1,0 +1,5 @@
+{
+ "version": "0.44.0",
+ "sha256": "b5a6ec512cfdd45a210e5ff1f9fee41357430a45edd5b0022bd9c3f2d67a8684",
+ "notes": "## Novidades da 0.44.0\n- **Escala pelo celular:** no app da equipe, quem tem a autorização nova \"Montar a escala pelo celular\" (ou publica sets) abre o set e monta a escala em \"👥 Escala\": equipes, pessoas e funções, com aviso de quem está indisponível no dia. O Windows mostra a escala em \"Mudanças feitas pelo celular\" para aceitar.\n- **Equipes e pessoas pelo celular:** quem libera pessoas edita as equipes (membros e responsável) e as pessoas (nome e o que tocam) na aba Equipe. O Windows traz em \"Trazer da equipe online\"; as equipes do administrador master continuam pedindo confirmação de quem não é o master.\n- Por dentro: mais telas passaram a montar o texto da tela de forma mais segura (Analisador, Ensaios, Estúdio, envio do set).\n- **App da equipe 0.17.0.** **Depois de atualizar, clique em \"Publicar o app da equipe\"** (regras novas e o app novo)."
+}

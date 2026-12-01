@@ -1,0 +1,5 @@
+{
+ "version": "0.46.0",
+ "sha256": "f41f72f9115cf81740f826cf8555a901299cc0dd263438921991972bb2b970ef",
+ "notes": "## Novidades da 0.46.0\n- **Confirmar presença na escala pelo celular:** no culto em que está na escala, a pessoa toca em \"✅ Vou\" ou \"❌ Não vou\" (com o motivo, se quiser). O responsável vê quem confirmou no celular, e o Windows mostra no bloco \"👥 Escala deste culto\" do Set e em \"📥 Mudanças da equipe\". Só para ver: não há nada para aceitar.\n- **🥁 Metrônomo solto:** no menu lateral (Ferramentas), um painel no canto que continua tocando enquanto você usa as outras telas; no app da equipe, no menu ☰. O mesmo clique do Modo palco, com BPM, compasso e \"👆 Tocar no ritmo\".\n- **App da equipe 0.19.0** (presença e metrônomo). **Depois de atualizar, clique em \"Publicar o app da equipe\"** (regra nova da presença; sem isso a presença não grava).\n- Com esta versão termina a lista de recursos do Windows que faltavam no app da equipe."
+}

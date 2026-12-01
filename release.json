@@ -1,0 +1,5 @@
+{
+ "version": "0.45.0",
+ "sha256": "5ad68dda022f0f56b958c7a475dc42e5f017c65a6b352f0050b71c17a7820074",
+ "notes": "## Novidades da 0.45.0\n- Por dentro: as últimas telas (Estudos, Equipe online e o Set do culto) passaram a montar o texto da tela de forma mais segura (todo texto é escapado). Com isso nenhuma tela do programa monta HTML com texto solto (fim do M-6). Nada muda no uso.\n- **App da equipe 0.18.0** (a aba Estudos, por dentro). As regras não mudam; \"Publicar o app da equipe\" é opcional (nada muda no uso)."
+}

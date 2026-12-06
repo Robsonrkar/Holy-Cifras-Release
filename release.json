@@ -1,0 +1,5 @@
+{
+ "version": "0.47.0",
+ "sha256": "96a1305876f6e543aad4dfd239dd5ce85ce3761a730017b133ad841c5081da08",
+ "notes": "## Novidades da 0.47.0\n- **Presença automática pela meta de ensaio:** quem faz os 40 min de ensaio do set fica confirmado no culto sem responder (\"pela meta 🎸\"). \"❌ Não vou\" vale mais que a meta, e quem marcou o dia como indisponível aparece como \"não vai\".\n- **🎶 Playlist Repertório** (menu, logo abaixo de Repertório, no Windows e no celular): todas as músicas com link para ouvir em sequência — tocar tudo, ⏮ ⏭, embaralhar, repetir; YouTube e .mp3 passam sozinhos; continua tocando nas outras telas.\n- **Gravação de ensaio que não se perde:** cada segundo gravado vai para o disco (no celular, para o aparelho). Se o programa cair, ao abrir de novo aparece \"♻️ Recuperar\" e o ensaio conta na meta.\n- **Pasta dos ensaios da equipe:** escolha uma vez uma pasta no Google Drive e cada gravação vai sozinha para lá em MP4.\n- **App da equipe 0.20.0.** Depois de atualizar, clique em \"Publicar o app da equipe\" (a regra do Firebase não muda)."
+}

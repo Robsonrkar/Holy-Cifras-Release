@@ -1,0 +1,5 @@
+{
+ "version": "0.47.1",
+ "sha256": "fb371286075c12a12071d29d3035ab42d78511d156a23b42b2c59e3c4a058532",
+ "notes": "## Novidades da 0.47.1\n- **Menos consumo do Firebase (evita ficar sem acesso):** o plano gratuito dá 50 mil leituras por dia e o programa chegou a 49 mil e 48 mil em dois dias seguidos. O Windows relia avisos e ensaios a cada 30 segundos, mesmo fora da tela de Avisos.\n  - Agora relê a cada 1 minuto só com a tela Avisos e ensaios aberta e a janela visível, e a cada 5 minutos nas outras telas (só para o contador de avisos novos). Em uso normal isso gasta cerca de 10 vezes menos.\n  - As listas pedem páginas menores (25 avisos, 25 ensaios, 100 presenças).\n  - **Guarda de cota:** se o Firebase responder que a cota do dia acabou, o programa para de consultar por 1 hora, mostra uma mensagem clara e continua com o que já tinha na tela. A cota zera todo dia por volta das 5h.\n- **App da equipe 0.20.1:** o celular deixou de reler a meta de ensaio a cada sinal de vida de quem está gravando; relê só quando um ensaio começa, termina ou entra, e no máximo de 5 em 5 minutos. Depois de atualizar, clique em \"Publicar o app da equipe\" (as regras não mudam)."
+}

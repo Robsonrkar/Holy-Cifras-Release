@@ -1,0 +1,5 @@
+{
+ "version": "0.49.0",
+ "sha256": "1a7e765471f4f1ae1f8f26d876e4496f7056d17b1d5a9cb37124dd526373b941",
+ "notes": "## Novidades da 0.49.0\n- **Entrar só com o login:** no computador de um membro não é mais preciso colar o link da equipe nem configurar nada. \"Entrar na equipe\" já vem com a equipe e mostra só **Entrar com Google** e **e-mail e senha**; os acessos vêm da lista da equipe (quem não está nela vê \"Aguardando liberação\"). Outra equipe continua possível em \"Outra equipe (avançado)\", que lembra as equipes já usadas. Na primeira vez é preciso ter internet.\n- **Google no Windows sem o Google Cloud:** o login com o Google passa pela página do app da equipe no navegador; o cartão \"Login com Google no Windows\" saiu da tela Equipe online (quem já tinha configurado continua funcionando).\n- **Equipe online só para o administrador:** os outros veem \"A equipe já está configurada por …\".\n- **App da equipe 0.22.0** (página de login do computador). Depois de atualizar, clique em \"Publicar o app da equipe\" (as regras não mudam). O arquivo de dados abre igual. Voltar para a 0.48.0 é seguro."
+}

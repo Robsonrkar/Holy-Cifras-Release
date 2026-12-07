@@ -1,0 +1,5 @@
+{
+ "version": "0.50.0",
+ "sha256": "e3357998bfdb0e0b943a053adce4e0882ce0e750f4c0e17608bae067f71cae3d",
+ "notes": "## Novidades da 0.50.0\n- Menos consumo do Firebase: avisos, ensaios e a biblioteca da equipe passam a ler só o que mudou (no Windows e no celular); cartão 'Leituras do Firebase neste computador' em Equipe online."
+}

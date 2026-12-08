@@ -1,0 +1,5 @@
+{
+ "version": "0.55.0",
+ "sha256": "8faf7fbfd84a702a920a8b4b5d4301aeaef39b151e700cf808e8f5f1237405b0",
+ "notes": "## Novidades da 0.55.0\n- **Sala de ensaio em grupo online:** todos tocam a mesma referência (clique, áudio do set ou YouTube) no mesmo instante, com contagem, cifra rolando junto e o tempo valendo para a meta.\n- Quem está na escala entra pelo set (no celular, também pelo Início). Lidera o responsável do set ou quem publica sets. Ninguém ouve ninguém ao vivo; o YouTube é só no celular e aproximado.\n- App da equipe 0.28.0. **Depois de instalar: \"Publicar o app da equipe\"** (as regras do Firebase mudaram; sem isso a sala diz \"sem permissão\"). O arquivo de dados abre igual."
+}

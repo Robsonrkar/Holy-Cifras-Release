@@ -1,0 +1,5 @@
+{
+ "version": "0.58.0",
+ "sha256": "cd44825b49f4bd867b1a6c1c7b5917894c7fbc3b1ac06aed3028c230803f4e6e",
+ "notes": "## Novidades da 0.58.0\n- **Equipe do culto no set:** a escala tem um campo para a Formação do louvor e outro para a Equipe do culto. Em Equipes e escala, cada equipe tem o seu tipo.\n- **Lista de funções inteira**, em duas colunas, sem cortar.\n- **Telas mais leves:** pessoas, equipes e partes do set resumidas, que abrem ao clicar; busca de pessoas; grupos do menu que abrem e fecham. Nenhuma função saiu.\n- App da equipe 0.31.0. **Depois de instalar em todos os computadores: \"Publicar o app da equipe\"** (as regras do Firebase não mudaram). O arquivo de dados abre igual."
+}

@@ -1,0 +1,5 @@
+{
+ "version": "0.59.0",
+ "sha256": "a5e6f0ddcbf65a23873f25aa51aa1b02c542c43ca1088bdc17665bcca8f0323f",
+ "notes": "## Novidades da 0.59.0\n- **Vários ministérios:** o Master e o Administrador criam ministérios, cada um com as suas cifras, escalas e pessoas. O que já existia é o Ministério Corpo.\n- **Código de acesso:** convide por link, QR Code ou código de 8 caracteres, que vale 24 horas.\n- **Criar conta no app da equipe:** quem não tem código pede a liberação, e o responsável escolhe o ministério.\n- App da equipe 0.32.0. **Depois de instalar em todos os computadores: \"Publicar o app da equipe\"** (as regras do Firebase mudaram). O arquivo de dados abre igual."
+}

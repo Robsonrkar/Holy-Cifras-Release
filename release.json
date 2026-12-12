@@ -1,0 +1,5 @@
+{
+ "version": "0.60.0",
+ "sha256": "f5d1e7ace5d5c4fd70886b72f057874f5efc37c9ca2faa06d95ab1894f4d84aa",
+ "notes": "## Novidades da 0.60.0\n- **Ministérios com autorização:** em Usuários e acessos, ver todos, ver só os seus, criar, editar e excluir. O nome fica fixo, com o ✎ para editar.\n- **Excluir ministério:** digitando o nome; vai para a Lixeira por 30 dias (Restaurar) e o PC guarda um backup em Documentos\\Holy Cifras\\backups.\n- **Fotos:** toque nas iniciais para pôr a sua foto; quem edita o ministério troca a imagem dele.\n- **Presença no cartão da escala:** \"Vou estar\" ou \"Não vou\" sem abrir a escala (Windows e app da equipe).\n- **Playlist Repertório:** o ✕ tira a música da sua lista; \"Tiradas da lista\" devolve.\n- Telas mais limpas: Equipe online, Áudios e Pastas e integrações mostram o resumo e abrem o resto ao clicar. No app da equipe, o menu agrupado como no Windows.\n- App da equipe 0.33.0. **Depois de instalar em todos os computadores: \"Publicar o app da equipe\"** (as regras do Firebase mudaram). O arquivo de dados abre igual."
+}

@@ -1,0 +1,5 @@
+{
+ "version": "0.67.1",
+ "sha256": "90ddd692358697e10ce3585462dc401b5ca7588b934ad8ad44f61e3936400b3e",
+ "notes": "## Novidades da 0.67.1\n- **Sala de ensaio no computador:** some o aviso \"Algo não funcionou\" e a formação mostra quem está na sala. Se quem comanda sair com a música tocando, ela continua para os outros.\n- **Trocar de culto dentro da sala:** se você está em mais de uma escala, escolha a outra na lista do alto, no computador e no celular. O tempo do ensaio anterior fica guardado.\n- **⭐ Suas escalas:** a lista de cultos mostra a hora e a sua função, para separar dois cultos do mesmo dia.\n- **Todos na mesma sala:** se alguém estiver na sala de outro culto, o app avisa e um toque leva você até lá. No Início do celular, aparece quem já está na sala.\n- App da equipe 0.40.1. **Depois de instalar em todos os computadores: \"Publicar o app da equipe\".** O arquivo de dados abre igual."
+}

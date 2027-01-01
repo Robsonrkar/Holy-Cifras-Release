@@ -1,0 +1,5 @@
+{
+ "version": "0.76.0",
+ "sha256": "ff936afe0f336d9a026b41d7584e290b4cac3e183e9364b54511497ea40f5631",
+ "notes": "## Novidades da 0.76.0\n- **Programa parado gasta muito menos internet da equipe:** com ninguém mexendo há 10 minutos, ele consulta os avisos a cada 15 minutos e volta ao normal no primeiro toque. Na meta de ensaio, lê só o que mudou. Durante ensaio, gravação, transmissão ou sala, nada muda.\n- **Ninguém sai da escala por engano:** antes de tirar alguém pela meta, o programa lê todos os ensaios de novo. Sem conseguir ler, não tira ninguém.\n- **Início numa página só:** o que falta no culto fica dentro do próximo passo, e as próximas escalas vêm logo abaixo.\n- **Configurações:** Conta e Aparência lado a lado.\n- **Vídeo de ensaio que não abre:** o Modo ensaio avisa e oferece mandar só aquele arquivo para a Lixeira. Nada é apagado sozinho.\n- O app da equipe continua na 0.48.0: não precisa publicar de novo. O arquivo de dados abre igual."
+}
